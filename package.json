@@ -1,6 +1,6 @@
 {
   "devDependencies": {
-    "vitepress": "^1.0.0-beta.3"
+    "vitepress": "^1.6.4"
   },
   "scripts": {
     "docs:dev": "vitepress dev docs",
@@ -8,6 +8,16 @@
     "docs:preview": "vitepress preview docs"
   },
   "dependencies": {
-    "firebase-tools": "^15.34.2"
+    "firebase-tools": "^15.40.0"
+  },
+  "overrides": {
+    "tar": "8.1.10",
+    "minimatch": "11.0.19",
+    "glob": "14.0.6",
+    "uuid": "11.1.1",
+    "@vue/server-renderer": "3.5.42",
+    "esbuild": "0.25.12",
+    "vite": "6.4.6",
+    "@opentelemetry/core": "2.12.2"
   }
 }
